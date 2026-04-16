@@ -15,7 +15,7 @@
                                     <img src="{{asset('assets/img/site-img/project-1.jpg') }}" alt="">
                                 </a>
 
-                                <div class="button-1">
+                                <div class="button-1 projectBtn">
                                     <a href="#">View details</a>
                                 </div>
                             </div>
@@ -24,7 +24,7 @@
                                     <img src="{{asset('assets/img/site-img/project-2.jpg') }}" alt="">
                                 </a>
 
-                                <div class="button-2">
+                                <div class="button-2 projectBtn">
                                     <a href="#">View details</a>
                                 </div>
                             </div>
@@ -33,7 +33,7 @@
                                     <img src="{{asset('assets/img/site-img/project-3.jpg') }}" alt="">
                                 </a>
 
-                                <div class="button-3">
+                                <div class="button-3 projectBtn">
                                     <a href="#">View details</a>
                                 </div>
                             </div>
@@ -42,7 +42,7 @@
                                     <img src="{{asset('assets/img/site-img/project-4.jpg') }}" alt="">
                                 </a>
 
-                                <div class="button-4">
+                                <div class="button-4 projectBtn">
                                     <a href="#">View details</a>
                                 </div>
                             </div>

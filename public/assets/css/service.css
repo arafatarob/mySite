@@ -2,11 +2,13 @@
   width: 100%;
   position: relative;
 }
+
 @media screen and (max-width: 767px) {
   .typing-area {
     display: none;
   }
 }
+
 .typing-area::before {
   content: "";
   border-top: 500px solid black;
@@ -14,15 +16,18 @@
   position: absolute;
   top: -3px;
 }
+
 .typing-area .typing {
   gap: 10px;
 }
+
 .typing-area .typing .text {
   display: block;
   font-size: 43px;
   line-height: 60px;
   position: relative;
 }
+
 @media screen and (max-width: 400px) {
   .typing-area .typing .text {
     display: block;
@@ -31,11 +36,13 @@
     position: relative;
   }
 }
+
 .typing-area .typing .first-text {
   color: var(--green-color);
   -webkit-text-stroke-width: 2px;
   -webkit-text-stroke-color: #fff;
 }
+
 @media screen and (max-width: 991px) {
   .typing-area .typing .first-text {
     color: var(--green-color);
@@ -43,10 +50,12 @@
     -webkit-text-stroke-color: #fff;
   }
 }
+
 .typing-area .typing .second-text {
   -webkit-text-stroke-width: 1px;
   -webkit-text-stroke-color: #fff;
 }
+
 .typing-area .typing .second-text::before {
   content: "";
   position: absolute;
@@ -61,12 +70,14 @@
   border-left: 1px solid white;
   animation: type 15s steps(30) infinite;
 }
+
 @media screen and (max-width: 400px) {
   .typing-area .typing .second-text::before {
     height: 50% !important;
     top: 18px !important;
   }
 }
+
 .typing-area .logo-animate {
   position: absolute;
   right: 360px;
@@ -74,6 +85,7 @@
   z-index: -1;
   animation: upanimation 3s;
 }
+
 .typing-area .logo-animate::before {
   content: "";
   position: absolute;
@@ -84,16 +96,18 @@
   right: 130px;
   rotate: 79deg;
 }
+
 @media screen and (max-width: 400px) {
   .typing-area .logo-animate {
     display: none;
   }
 }
+
 .typing-area img {
   width: 350px;
   height: 350px;
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   border-radius: 50%;
   border: 7px solid var(--green-color);
 }
@@ -105,20 +119,24 @@
   position: relative;
   top: -5px;
 }
+
 @media screen and (max-width: 767px) {
   .mobile-typing-area {
     display: block;
   }
 }
+
 .mobile-typing-area .mobile-typing {
   gap: 10px;
 }
+
 .mobile-typing-area .mobile-typing .text {
   display: block;
   font-size: 43px;
   line-height: 60px;
   position: relative;
 }
+
 @media screen and (max-width: 400px) {
   .mobile-typing-area .mobile-typing .text {
     display: block;
@@ -127,16 +145,19 @@
     position: relative;
   }
 }
+
 @media screen and (max-width: 360px) {
   .mobile-typing-area .mobile-typing .text {
     font-size: 15px !important;
   }
 }
+
 .mobile-typing-area .mobile-typing .mobile-first-text {
   color: var(--green-color);
   -webkit-text-stroke-width: 2px;
   -webkit-text-stroke-color: #fff;
 }
+
 @media screen and (max-width: 991px) {
   .mobile-typing-area .mobile-typing .mobile-first-text {
     color: var(--green-color);
@@ -144,10 +165,12 @@
     -webkit-text-stroke-color: #fff;
   }
 }
+
 .mobile-typing-area .mobile-typing .mobile-second-text {
   -webkit-text-stroke-width: 1px;
   -webkit-text-stroke-color: #fff;
 }
+
 .mobile-typing-area .mobile-typing .mobile-second-text::before {
   content: "";
   position: absolute;
@@ -162,6 +185,7 @@
   border-left: 1px solid white;
   animation: type 15s steps(30) infinite;
 }
+
 @media screen and (max-width: 400px) {
   .mobile-typing-area .mobile-typing .mobile-second-text::before {
     height: 50% !important;
@@ -170,18 +194,21 @@
 }
 
 .service-area {
-  margin-top: 300px;
+  margin-top: 350px !important;
 }
+
 @media screen and (max-width: 400px) {
   .service-area {
     margin-top: 0px !important;
   }
 }
+
 @media screen and (max-width: 992px) {
   .service-area .services {
     gap: 11px !important;
   }
 }
+
 .service-area .service-items {
   overflow: hidden;
   width: 100%;
@@ -190,6 +217,7 @@
   justify-content: space-between;
   align-items: center;
 }
+
 .service-area .service1 {
   background-image: var(--service-image);
   margin-bottom: 60px;
@@ -198,18 +226,25 @@
   animation-timeline: view();
   animation-range: entry 0% cover 35%;
 }
+
 .service-area .service1 .image {
   width: 30%;
 }
+
+.services {
+  margin-top: 50px;
+}
+
 .service-area .service1 .image img {
   max-width: 400px;
   max-height: 100%;
   border-radius: 50%;
   position: relative;
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   left: 30px;
 }
+
 .service-area .service1 .description {
   width: 70%;
   max-width: 800px;
@@ -217,26 +252,30 @@
   border-radius: 50%;
   position: relative;
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   left: 30px;
 }
+
 @media screen and (max-width: 992px) {
   .service-area .service1 {
     width: 49% !important;
     height: 435px !important;
   }
 }
+
 @media screen and (max-width: 768px) {
   .service-area .service1 {
     width: 100% !important;
     height: 314px !important;
   }
 }
+
 @media screen and (max-width: 509px) {
   .service-area .service1 {
     height: 373px !important;
   }
 }
+
 .service-area .service1 .service-heading h5 {
   font-size: 30px;
   text-transform: uppercase;
@@ -248,6 +287,7 @@
   letter-spacing: 3px;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
+
 .service-area .service1 .service-details p {
   margin: 0px 0px 20px 0px;
   font-size: 19px;
@@ -259,16 +299,19 @@
   padding-top: 20px;
   text-align: left;
 }
+
 @media screen and (max-width: 768px) {
   .service-area .service1 .service-details p {
     width: 100% !important;
   }
 }
+
 @media screen and (max-width: 400px) {
   .service-area .service1 .service-details p {
     font-size: 16px !important;
   }
 }
+
 .service-area .service1 .button-area a {
   background-color: var(--green-color);
   padding: 4px 15px;
@@ -278,14 +321,17 @@
   text-transform: uppercase;
   font-weight: 600;
 }
+
 .service-area .service1 .button-area a:hover {
   color: #000 !important;
 }
+
 @media screen and (max-width: 991px) {
   .service-area .service1 .button-area a {
     font-size: 12px !important;
   }
 }
+
 .service-area .service-button a {
   background-color: var(--green-color);
   padding: 4px 15px;
@@ -295,9 +341,11 @@
   font-weight: 600;
   font-size: 18px;
 }
+
 .service-area .service-button a:hover {
   color: #000 !important;
 }
+
 @media screen and (max-width: 991px) {
   .service-area .service-button a {
     font-size: 14px !important;
@@ -320,6 +368,7 @@
   font-weight: bold;
   color: var(--black-color);
 }
+
 @media screen and (max-width: 360px) {
   .section-title h2 {
     font-size: 2rem !important;
@@ -346,6 +395,7 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
 .pricing-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -358,15 +408,18 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
 @media (min-width: 1024px) {
   .pricing-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
 /*
 * Card Styles
 */
-.service-card, .pricing-card {
+.service-card,
+.pricing-card {
   background-color: var(--white-color);
   padding: 2rem;
   border-radius: 0.75rem;
@@ -374,7 +427,8 @@
   transition: transform 0.3s ease-in-out;
 }
 
-.service-card:hover, .pricing-card:hover {
+.service-card:hover,
+.pricing-card:hover {
   transform: translateY(-10px);
 }
 
@@ -389,13 +443,15 @@
   text-align: center;
   margin-bottom: 1.5rem;
 }
+
 @media screen and (max-width: 360px) {
   .service-card h3 {
     font-size: 1.3rem !important;
   }
 }
 
-.web-design-header, .digital-marketing-header {
+.web-design-header,
+.digital-marketing-header {
   color: var(--green-color);
 }
 
@@ -434,7 +490,8 @@
 
 .progress-bar-container {
   width: 100%;
-  background-color: #e5e7eb; /* Keeping a light gray for contrast */
+  background-color: #e5e7eb;
+  /* Keeping a light gray for contrast */
   border-radius: 9999px;
   overflow: hidden;
 }
@@ -453,7 +510,8 @@
   justify-content: flex-end;
 }
 
-.progress-bar-web, .progress-bar-digital {
+.progress-bar-web,
+.progress-bar-digital {
   background-color: var(--green-color);
 }
 
@@ -488,6 +546,7 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
 .pricing-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -500,15 +559,18 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
 @media (min-width: 1024px) {
   .pricing-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
 /*
 * Card Styles
 */
-.service-card, .pricing-card {
+.service-card,
+.pricing-card {
   background-color: var(--white-color);
   padding: 2rem;
   border-radius: 0.75rem;
@@ -516,7 +578,8 @@
   transition: transform 0.3s ease-in-out;
 }
 
-.service-card:hover, .pricing-card:hover {
+.service-card:hover,
+.pricing-card:hover {
   transform: translateY(-10px);
 }
 
@@ -532,7 +595,8 @@
   margin-bottom: 1.5rem;
 }
 
-.web-design-header, .digital-marketing-header {
+.web-design-header,
+.digital-marketing-header {
   color: var(--green-color);
 }
 
@@ -571,7 +635,8 @@
 
 .progress-bar-container {
   width: 100%;
-  background-color: #e5e7eb; /* Keeping a light gray for contrast */
+  background-color: #e5e7eb;
+  /* Keeping a light gray for contrast */
   border-radius: 9999px;
   overflow: hidden;
 }
@@ -590,7 +655,8 @@
   justify-content: flex-end;
 }
 
-.progress-bar-web, .progress-bar-digital {
+.progress-bar-web,
+.progress-bar-digital {
   background-color: var(--green-color);
 }
 
@@ -657,15 +723,20 @@
 .cta-button {
   width: 100%;
   background-color: var(--green-color);
-  color: var(--white-color);
+  color: var(--black-color);
   font-weight: bold;
   padding: 0.75rem 1.5rem;
   border-radius: 0.5rem;
-  transition: background-color 0.3s;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+  text-transform: uppercase;
+  text-decoration: none;
 }
 
 .cta-button:hover {
-  background-color: #71B300; /* A darker shade of the green color */
+  background-color: var(--white-color);
+  color: var(--green-color) !important;
+  border-color: var(--green-color);
 }
 
 /* Service Table specific styles */
@@ -679,7 +750,8 @@
   text-align: left;
 }
 
-.service-table th, .service-table td {
+.service-table th,
+.service-table td {
   padding: 1rem;
   border-bottom: 1px solid #e5e7eb;
 }
@@ -703,7 +775,8 @@
 }
 
 .table-cross-icon {
-  color: #ef4444; /* A shade of red for contrast */
+  color: #ef4444;
+  /* A shade of red for contrast */
   font-weight: bold;
   font-size: 1.5rem;
   vertical-align: middle;
@@ -718,4 +791,6 @@
   color: #888;
   font-size: 0.875rem;
   margin-right: 0.5rem;
-}/*# sourceMappingURL=service.css.map */
+}
+
+/*# sourceMappingURL=service.css.map */
