@@ -15,7 +15,7 @@
                         </div>
 
                         <div id="leadGallery" class="lead-genetation gallery-portfolio section-margin">
-                            <h5>lead generation</h5>
+                            <h5 class="heading">lead generation</h5>
 
                             <div class="gallery d-flex">
                                 <div class="image-items inner-gallery1">
@@ -31,7 +31,7 @@
                             </div>
                         </div>
                         <div id="thumbnailGallery" class="thumbnail gallery-portfolio section-margin">
-                            <h5>Thumbnail Design</h5>
+                            <h5  class="heading">Thumbnail Design</h5>
 
                             <div class="gallery d-flex">
                                 <div class="image-items inner-gallery1">
@@ -110,7 +110,7 @@
                         </div>
 
                         <div id="youtubeResult" class="youtubeGallery gallery-portfolio section-margin">
-                            <h5>Youtube result</h5>
+                            <h5 class="heading">Youtube result</h5>
 
                             <div class="gallery d-flex">
                                 <div class="image-items inner-gallery1">

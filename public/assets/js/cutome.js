@@ -28,6 +28,55 @@
 
 //   smooth scroll 
 
+// menu active on off
+
+// 1. Shob section ebong nav links gulo select korun
+const sections = document.querySelectorAll('section[id]'); // Jei section gulor id ache
+const navLinks = document.querySelectorAll('.navbar-menu ul li a');
+
+// 2. Observer options set korun
+const options = {
+    threshold: 0.6 // Section-er 60% jokhon screen-e ashbe, tokhon active hobe
+};
+
+// 3. Observer logic
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            // Shob link theke active class remove korun
+            navLinks.forEach((link) => link.classList.remove('active'));
+
+            // Sudhu current section-er sathe match kora link-e active class add korun
+            const activeLink = document.querySelector(`.navbar-menu ul li a[href*="#${entry.target.id}"]`);
+            if (activeLink) {
+                activeLink.classList.add('active');
+            }
+        }
+    });
+}, options);
+
+// 4. Protiti section-ke observe kora shuru korun
+sections.forEach((section) => {
+    observer.observe(section);
+});
+
+
+
+// header
+
+const header = document.querySelector('header');
+const menuBar = document.querySelector('.menu-bar');
+
+window.addEventListener('scroll', function() {
+    if (window.scrollY > 300) {
+        header.classList.add('nav_color');
+        menuBar.classList.add('nav_color');
+    } else {
+        header.classList.remove('nav_color');
+        menuBar.classList.remove('nav_color');
+    }
+});
+
 
 document.querySelector(".menu i").addEventListener("click", function(){
     document.querySelector(".navbar-menu ul").classList.toggle("top-menu");

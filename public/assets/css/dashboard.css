@@ -1,0 +1,83 @@
+/* utilities area Start */
+html {
+  scroll-behavior: smooth !important;
+}
+
+*,
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+  border-radius: 6px;
+  padding: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--green-color);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent linear-gradient(#fbfbfb, #ececec, #cecece) repeat scroll 0 0;
+}
+
+:root {
+  --green-color: #00FF85;
+  --white-color: #fff;
+  --black-color: #000;
+  --box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  --3d-white: linear-gradient(90deg, #EEEDFD, #F3F3FF, #F9F8FE, #fff, #fff, #fff);
+  --3d-inverse-white: linear-gradient(90deg, #fff, #fff, #fff, #EEEDFD, #F3F3FF, #F9F8FE);
+  --dark-blue: #181818;
+  --border-color: 1px solid rgba(255, 255, 255, 0.8);
+  --border-box: 1px solid rgba(255, 255, 255, 0.5);
+  --section-color: #008080;
+  --section-color2: #8B0000;
+  --nav-bg: #121212;
+  /* Very Dark Gray/Black */
+  --heading-color: #00FF7F;
+  /* Spring Green */
+  --body-text: #FFFFFF;
+  /* White */
+  --glow-color: #ccc;
+  /* Lime/Neon Green */
+  --portfolio-card: #1A1A2E;
+  --portfolio-card-glow: #00CC00;
+  --dark-red: #e91e63;
+}
+
+body{
+    background: var(--dark-blue);
+}
+
+header {
+    position: fixed;
+    background: rgba(255, 255, 255, 0.1);
+    min-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: var(--box-shadow);
+    padding: 20px 20px;
+    backdrop-filter: blur(10px);
+    top: 0;
+    left: 0;
+}
+
+main {
+    margin: 100px 0 0 250px;
+}

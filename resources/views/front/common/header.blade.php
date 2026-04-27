@@ -33,12 +33,12 @@
         <div class="menu-bar">
             <div class="container">
                 <div class="row">
-                    <div class="col-5 col-md-3 col-sm-3">
+                    <div class="col-5 col-md-2 col-sm-3">
                         <div class="navbar-logo d-flex align-items-center">
                             <a href="{{route('home')}}"><i class="fa-solid fa-crown"></i> arafat</a>
                         </div>
                     </div>
-                    <div class="col-7 col-md-9 col-sm-9">
+                    <div class="col-7 col-md-10 col-sm-9">
                         <div class="menu">
                             <i class="fa-solid fa-bars"></i>
                         </div>
@@ -48,10 +48,10 @@
                         <div class="navbar-menu">
 
                             <ul>
-                                <li><a href="{{route('home')}}">home</a></li>
+                                <li><a class="active" href="{{route('home')}}">home</a></li>
                                 <li><a href="{{ route('home') }}#aboutMe">about me</a></li>
-                                <li><a href="{{ route('home') }}#projects">projects</a></li>
-                                <li><a href="{{ route('service') }}">services</a></li>
+                                <li><a href="{{ route('home') }}#project">projects</a></li>
+                                <li><a href="{{ route('home') }}#service">services</a></li>
                                 <li><a href="{{ route('portfolio') }}">portfolio</a></li>
                                 <li class="signup"><a href="">signup <i class="fa-solid fa-sort-down"></i> </a>
                                     <ul id="dropdown">

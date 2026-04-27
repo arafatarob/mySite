@@ -1,11 +1,11 @@
 .portfolio-area {
-  background-color: var(--section-color2);
-  box-sizing: border-box;
-  box-shadow: var(--box-shadow);
-  padding-top: 50px;
-  padding-bottom: 50px;
-  max-width: 100%;
-  margin-top: 73px !important;
+    background-color: var(--section-color2);
+    box-sizing: border-box;
+    box-shadow: var(--box-shadow);
+    padding-top: 100px;
+    padding-bottom: 50px;
+    max-width: 100%;
+    margin-top: 0px !important;
 }
 
 .portfolio-area .portfolio .tab-section {
@@ -59,15 +59,18 @@
 }
 
 .portfolio-area .portfolio .gallery-portfolio h5 {
-  font-size: 30px;
-  text-transform: capitalize;
-  margin-bottom: 10px;
+    font-size: 30px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: var(--heading-color);
+    text-align: center;
 }
 
 .portfolio-area .portfolio .gallery-portfolio .gallery {
-  gap: 20px;
-  align-items: center;
-  flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
 }
 
 .portfolio-area .portfolio .gallery-portfolio .gallery .image-items {

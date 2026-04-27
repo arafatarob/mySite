@@ -1,7 +1,7 @@
 <!-- projects area -->
 
 
-    <section class="project-area section-margin" id="projects">
+    <section class="project-area section-margin" id="project">
         <div class="container">
             <div class="row">
                 <div class="col-12">
